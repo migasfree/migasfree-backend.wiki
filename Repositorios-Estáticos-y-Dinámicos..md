@@ -4,7 +4,7 @@
 
 3. Hasta ahora para configurar los repositorios externos a migasfree se realizaba mediante instalación de un paquete. Esto puede ser mejorado si añadimos una tabla en la BD para estos repositorios estáticos, y que sea el propio cliente de migasfree quien los configure. 
 
-4.- Se puede utilizar **apt-cache-ng** o similar  para cachear los paquetes y minimizar el tráfico de red de los clientes. 
+4. Se puede utilizar **apt-cache-ng** o similar  para cachear los paquetes y minimizar el tráfico de red de los clientes. 
 
 
 
